@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "800170893206",
+    "project_id": "walletunsaacsesion03",
+    "storage_bucket": "walletunsaacsesion03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:800170893206:android:fd860f5a8d8df5c83fc7b7",
+        "android_client_info": {
+          "package_name": "com.example.wallet_unsaac_sesion03"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpT_37tomDbARK3O-9fOiWhXMpQF1frcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
